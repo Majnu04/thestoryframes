@@ -4,7 +4,12 @@ import { Menu, X } from 'lucide-react'
 import tsfLogo from '../../Elegant TSF Story Frames Badge.png'
 
 export function Logo({ light = false }: { light?: boolean }) {
-  return <Link to="/" className={`logo ${light ? 'logo-light' : ''}`} aria-label="TSF — The Story Frames, home"><img className="logo-image" src={tsfLogo} alt="TSF — The Story Frames" /></Link>
+  return (
+    <Link to="/" className={`logo ${light ? 'logo-light' : ''}`} aria-label="TSF — The Story Frames, home">
+      <img className="logo-image" src={tsfLogo} alt="TSF monogram" />
+      <span className="logo-text"><strong></strong><span>The Story Frames</span></span>
+    </Link>
+  )
 }
 
 export default function Navbar() {

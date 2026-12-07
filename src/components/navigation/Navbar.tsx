@@ -7,7 +7,10 @@ export function Logo({ light = false }: { light?: boolean }) {
   return (
     <Link to="/" className={`logo ${light ? 'logo-light' : ''}`} aria-label="TSF — The Story Frames, home">
       <img className="logo-image" src={tsfLogo} alt="TSF monogram" />
-      <span className="logo-text"><strong></strong><span>The Story Frames</span></span>
+      <span className="logo-text" aria-hidden="true">
+        <strong><span>The</span> Story</strong>
+        <span className="logo-subtitle"><i />Frames<i /></span>
+      </span>
     </Link>
   )
 }
